@@ -1,0 +1,53 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "UstaPlatform.PricingEngine/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Abstractions": "1.0.0",
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlatform.PricingEngine.dll": {}
+        }
+      },
+      "UstaPlatform.Abstractions/1.0.0": {
+        "runtime": {
+          "UstaPlatform.Abstractions.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "UstaPlatform.Domain/1.0.0": {
+        "runtime": {
+          "UstaPlatform.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UstaPlatform.PricingEngine/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Abstractions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

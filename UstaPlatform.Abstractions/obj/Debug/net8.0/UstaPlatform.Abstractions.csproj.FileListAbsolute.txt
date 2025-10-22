@@ -1,0 +1,14 @@
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.exe
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.deps.json
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.runtimeconfig.json
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.dll
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\bin\Debug\net8.0\UstaPlatform.Abstractions.pdb
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.AssemblyInfoInputs.cache
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.AssemblyInfo.cs
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.csproj.CoreCompileInputs.cache
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.dll
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\refint\UstaPlatform.Abstractions.dll
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.pdb
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\UstaPlatform.Abstractions.genruntimeconfig.cache
+C:\Users\YUSUFİ\source\repos\kodlar\UstaPlatformSolution\UstaPlatform.Abstractions\obj\Debug\net8.0\ref\UstaPlatform.Abstractions.dll
