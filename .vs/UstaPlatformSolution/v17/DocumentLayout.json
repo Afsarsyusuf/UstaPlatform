@@ -1,77 +1,77 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\",
+  "WorkspaceRootPath": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0464AB9B-A3CB-465B-8778-4168125FB5F4}|UstaPlatform.App\\UstaPlatform.App.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0464AB9B-A3CB-465B-8778-4168125FB5F4}|UstaPlatform.App\\UstaPlatform.App.csproj|solutionrelative:ustaplatform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\isemri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\isemri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\rota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\rota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\cizelge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\cizelge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.pricingengine\\fiyatlamamotoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|solutionrelative:ustaplatform.pricingengine\\fiyatlamamotoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{342691B8-E591-4BC3-9906-D82CB2E4A7AB}|UstaPlatform.Tests\\UstaPlatform.Tests.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{342691B8-E591-4BC3-9906-D82CB2E4A7AB}|UstaPlatform.Tests\\UstaPlatform.Tests.csproj|solutionrelative:ustaplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\README.md||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|solutionrelative:README.md||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.rules.sadakatindirimi\\sadakatindirimkurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|solutionrelative:ustaplatform.rules.sadakatindirimi\\sadakatindirimkurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.rules.haftasonu\\haftasonuekucretikurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|solutionrelative:ustaplatform.rules.haftasonu\\haftasonuekucretikurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.abstractions\\ipricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.abstractions\\ipricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|solutionrelative:ustaplatform.abstractions\\ipricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.pricingengine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.rules.sadakatindirimi\\sadakatindirimkurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|solutionrelative:ustaplatform.rules.sadakatindirimi\\sadakatindirimkurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.rules.haftasonu\\haftasonuekucretikurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|solutionrelative:ustaplatform.rules.haftasonu\\haftasonuekucretikurali.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{342691B8-E591-4BC3-9906-D82CB2E4A7AB}|UstaPlatform.Tests\\UstaPlatform.Tests.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{342691B8-E591-4BC3-9906-D82CB2E4A7AB}|UstaPlatform.Tests\\UstaPlatform.Tests.csproj|solutionrelative:ustaplatform.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.pricingengine\\fiyatlamamotoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|solutionrelative:ustaplatform.pricingengine\\fiyatlamamotoru.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\cizelge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\cizelge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\rota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\rota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\isemri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\isemri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0464AB9B-A3CB-465B-8778-4168125FB5F4}|UstaPlatform.App\\UstaPlatform.App.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0464AB9B-A3CB-465B-8778-4168125FB5F4}|UstaPlatform.App\\UstaPlatform.App.csproj|solutionrelative:ustaplatform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\README.md||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|\u00C7\u00F6z\u00FCm \u00D6\u011Feleri{AC80F682-3D55-C8F8-4895-A4A9EDD49434}|solutionrelative:README.md||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.pricingengine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A450448A-C1B5-4EFA-AEFA-F2F30923450D}|UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj|solutionrelative:ustaplatform.pricingengine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.abstractions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.abstractions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3877B91B-B61B-4093-9FC7-A7BDFEEAF088}|UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj|solutionrelative:ustaplatform.abstractions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{193E2B6E-73FC-4EA2-B860-63167C65F787}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.rules.sadakatindirimi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.rules.sadakatindirimi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B447C2D0-8205-47E3-B783-703D77D0E9C7}|UstaPlatform.Rules.SadakatIndirimi\\UstaPlatform.Rules.SadakatIndirimi.csproj|solutionrelative:ustaplatform.rules.sadakatindirimi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|c:\\users\\yusuf\u0130\\source\\repos\\kodlar\\ustaplatformsolution\\ustaplatform.rules.haftasonu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|c:\\users\\yusuf\u0130\\desktop\\ustaplatformsolution\\ustaplatform.rules.haftasonu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{54A06CEA-85BC-47F8-BADF-60992FB47C46}|UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj|solutionrelative:ustaplatform.rules.haftasonu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -86,108 +86,154 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 4,
               "Title": "UnitTest1.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Tests\\UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Tests\\UnitTest1.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Tests\\UnitTest1.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Tests\\UnitTest1.cs",
               "RelativeToolTip": "UstaPlatform.Tests\\UnitTest1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswDAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-21T20:41:12.139Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FiyatlamaMotoru.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
-              "RelativeToolTip": "UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:57:19.889Z"
+              "WhenOpened": "2025-10-21T20:41:12.139Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Cizelge.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Cizelge.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Cizelge.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Cizelge.cs",
-              "RelativeToolTip": "UstaPlatform.Domain\\Cizelge.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAgAAAAKAAAAAAAAAA==",
+              "Title": "FiyatlamaMotoru.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
+              "RelativeToolTip": "UstaPlatform.PricingEngine\\FiyatlamaMotoru.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:56:39.563Z"
+              "WhenOpened": "2025-10-19T20:57:19.889Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
+              "Title": "Cizelge.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Cizelge.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Cizelge.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Cizelge.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Cizelge.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:56:39.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Rota.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Rota.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Rota.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Domain\\Rota.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Rota.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Rota.cs",
               "RelativeToolTip": "UstaPlatform.Domain\\Rota.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:56:22.487Z"
+              "WhenOpened": "2025-10-19T20:56:22.487Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "IsEmri.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\IsEmri.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Domain\\IsEmri.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\IsEmri.cs",
-              "RelativeToolTip": "UstaPlatform.Domain\\IsEmri.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Title": "HaftasonuEkUcretiKurali.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
+              "RelativeToolTip": "UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:56:09.75Z"
+              "WhenOpened": "2025-10-19T20:57:47.914Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Vatandas.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Vatandas.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Vatandas.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Vatandas.cs",
-              "RelativeToolTip": "UstaPlatform.Domain\\Vatandas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Title": "SadakatIndirimKurali.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
+              "RelativeToolTip": "UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:55:15.528Z"
+              "WhenOpened": "2025-10-19T20:58:06.234Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Usta.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Usta.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Usta.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Domain\\Usta.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Usta.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Usta.cs",
               "RelativeToolTip": "UstaPlatform.Domain\\Usta.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:54:59.711Z"
+              "WhenOpened": "2025-10-19T20:54:59.711Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "IPricingRule.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\IPricingRule.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Abstractions\\IPricingRule.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\IPricingRule.cs",
+              "RelativeToolTip": "UstaPlatform.Abstractions\\IPricingRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:54:33.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IsEmri.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\IsEmri.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\IsEmri.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\IsEmri.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\IsEmri.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:56:09.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Vatandas.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Vatandas.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Vatandas.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Vatandas.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Vatandas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T20:55:15.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.App\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\Program.cs",
               "RelativeToolTip": "UstaPlatform.App\\Program.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-19T20:38:32.157Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 11,
               "Title": "README.md",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\README.md",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\README.md",
               "RelativeDocumentMoniker": "README.md",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\README.md",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\README.md",
               "RelativeToolTip": "README.md",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAC2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
@@ -195,23 +241,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "SadakatIndirimKurali.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
-              "RelativeToolTip": "UstaPlatform.Rules.SadakatIndirimi\\SadakatIndirimKurali.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:58:06.234Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "Talep.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Talep.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Talep.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Domain\\Talep.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Talep.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Talep.cs",
               "RelativeToolTip": "UstaPlatform.Domain\\Talep.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -219,35 +253,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "HaftasonuEkUcretiKurali.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
-              "RelativeToolTip": "UstaPlatform.Rules.Haftasonu\\HaftasonuEkUcretiKurali.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:57:47.914Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "IPricingRule.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\IPricingRule.cs",
-              "RelativeDocumentMoniker": "UstaPlatform.Abstractions\\IPricingRule.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\IPricingRule.cs",
-              "RelativeToolTip": "UstaPlatform.Abstractions\\IPricingRule.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-19T20:54:33.347Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 16,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
               "RelativeToolTip": "UstaPlatform.Rules.SadakatIndirimi\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -257,9 +267,9 @@
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Rules.Haftasonu\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\Program.cs",
               "RelativeToolTip": "UstaPlatform.Rules.Haftasonu\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -269,9 +279,9 @@
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.PricingEngine\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\Program.cs",
               "RelativeToolTip": "UstaPlatform.PricingEngine\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -281,9 +291,9 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Abstractions\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\Program.cs",
               "RelativeToolTip": "UstaPlatform.Abstractions\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -293,9 +303,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Program.cs",
               "RelativeDocumentMoniker": "UstaPlatform.Domain\\Program.cs",
-              "ToolTip": "C:\\Users\\YUSUF\u0130\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\Program.cs",
+              "ToolTip": "C:\\Users\\YUSUF\u0130\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\Program.cs",
               "RelativeToolTip": "UstaPlatform.Domain\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

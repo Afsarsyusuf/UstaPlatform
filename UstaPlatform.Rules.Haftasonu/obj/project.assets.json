@@ -33,11 +33,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj",
+      "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj",
       "projectName": "UstaPlatform.Rules.Haftasonu",
-      "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj",
+      "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\UstaPlatform.Rules.Haftasonu.csproj",
       "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\obj\\",
+      "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Rules.Haftasonu\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -58,8 +58,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
-              "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
+            "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
+              "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
             }
           }
         }

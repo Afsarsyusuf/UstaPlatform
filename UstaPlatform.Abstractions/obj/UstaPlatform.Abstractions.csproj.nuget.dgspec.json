@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {}
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {}
   },
   "projects": {
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
+        "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
         "projectName": "UstaPlatform.Abstractions",
-        "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
+        "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
         "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\obj\\",
+        "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
       "projectName": "UstaPlatform.Domain",
-      "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
+      "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
       "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\obj\\",
+      "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

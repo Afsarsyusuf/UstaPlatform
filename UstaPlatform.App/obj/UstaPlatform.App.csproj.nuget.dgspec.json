@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj": {}
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj": {}
   },
   "projects": {
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
+        "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
         "projectName": "UstaPlatform.Abstractions",
-        "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
+        "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj",
         "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\obj\\",
+        "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -69,14 +69,14 @@
         }
       }
     },
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj": {
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj",
+        "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj",
         "projectName": "UstaPlatform.App",
-        "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj",
+        "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\UstaPlatform.App.csproj",
         "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.App\\obj\\",
+        "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.App\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -97,14 +97,14 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
-                "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
+              "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
+                "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
               },
-              "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
-                "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj"
+              "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
+                "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj"
               },
-              "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj": {
-                "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj"
+              "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj": {
+                "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj"
               }
             }
           }
@@ -144,14 +144,14 @@
         }
       }
     },
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
         "projectName": "UstaPlatform.Domain",
-        "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
+        "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj",
         "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\obj\\",
+        "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -209,14 +209,14 @@
         }
       }
     },
-    "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj": {
+    "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj",
+        "projectUniqueName": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj",
         "projectName": "UstaPlatform.PricingEngine",
-        "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj",
+        "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\UstaPlatform.PricingEngine.csproj",
         "packagesPath": "C:\\Users\\YUSUFİ\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\obj\\",
+        "outputPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.PricingEngine\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -237,11 +237,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
-                "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
+              "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj": {
+                "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Abstractions\\UstaPlatform.Abstractions.csproj"
               },
-              "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
-                "projectPath": "C:\\Users\\YUSUFİ\\source\\repos\\kodlar\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj"
+              "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj": {
+                "projectPath": "C:\\Users\\YUSUFİ\\Desktop\\UstaPlatformSolution\\UstaPlatform.Domain\\UstaPlatform.Domain.csproj"
               }
             }
           }

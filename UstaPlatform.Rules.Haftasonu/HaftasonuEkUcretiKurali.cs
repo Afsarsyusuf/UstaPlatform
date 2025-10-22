@@ -12,8 +12,6 @@ namespace UstaPlatform.Rules.Haftasonu
             public string KuralAdi => "Hafta Sonu Ek Ücreti (%20)";
             public decimal Hesapla(decimal mevcutFiyat)
             {
-                // Simülasyon için bugünün hafta sonu olduğunu varsayalım
-                // Gerçek kod: var bugun = DateTime.Now.DayOfWeek;
                 var bugun = DayOfWeek.Saturday;
                 if (bugun == DayOfWeek.Saturday || bugun == DayOfWeek.Sunday)
                 {
